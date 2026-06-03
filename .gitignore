@@ -1,0 +1,109 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+out/
+publish/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+*.ncrunch*
+*.vsp
+*.vspx
+*.psess
+*.vspf
+*.pidb
+*.svclog
+*.vssscc
+*.vspscc
+
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# .NET
+TestResults/
+coverage/
+coverage.*/
+*.coverage
+*.coveragexml
+*.trx
+*.nupkg
+*.snupkg
+*.symbols.nupkg
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+*.DotSettings.user
+
+# ASP.NET Core local settings and secrets
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+
+# SQLite development databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+.cache/
+.npm/
+.yarn/
+.pnpm-store/
+coverage/
+lib-cov/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Angular SSR / server build output
+server/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+~$*
